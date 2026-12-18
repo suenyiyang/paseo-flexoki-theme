@@ -1,0 +1,7 @@
+{
+  "id": "suenyiyang-flexoki-theme",
+  "name": "Flexoki · Yiyang",
+  "requirements": {
+    "paseo": ">=0.21.6"
+  }
+}
