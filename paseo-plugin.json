@@ -1,6 +1,11 @@
 {
   "id": "suenyiyang-flexoki-theme",
   "name": "Paseo Flexoki",
+  "description": "Light and dark Flexoki themes for Paseo with customizable accent colors.",
+  "media": [
+    "docs/previews/flexoki-light.png",
+    "docs/previews/flexoki-dark.png"
+  ],
   "requirements": {
     "paseo": ">=0.21.6"
   }
