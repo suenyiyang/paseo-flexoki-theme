@@ -15,7 +15,7 @@ paseo plugin install github:suenyiyang/paseo-flexoki-theme
 
 在 **设置 → 外观** 中选择 **Flexoki Light** 或 **Flexoki Dark**。
 
-## 强调色
+## 主题色
 
 在插件设置中打开 **Flexoki accents**，分别输入浅色和深色主题的色值（`#RRGGBB`），点击 **Save**。焦点环和侧栏选中项的底色也会随之变化。
 
