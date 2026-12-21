@@ -12,7 +12,7 @@ export default function contribute(client: PluginClientContext) {
       const previous = current.get(mode);
       if (previous?.accent === accent) continue;
       previous?.remove();
-      const remove = client.addTheme({ id: mode, name: mode === "light" ? "Flexoki Paper" : "Flexoki Ink",
+      const remove = client.addTheme({ id: mode, name: mode === "light" ? "Paseo Flexoki · Paper" : "Paseo Flexoki · Ink",
         appearance: mode, colors: palette(mode, accent) });
       current.set(mode, { accent, remove });
     }

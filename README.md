@@ -1,6 +1,6 @@
-# Flexoki Paper & Ink for Paseo
+# Paseo Flexoki
 
-一张纸面，一套墨阶。为 Paseo 提供 **Paper** 和 **Ink** 两个独立主题，优先使用 [suenyiyang.com 的 DESIGN.md](https://github.com/suenyiyang/suenyiyang.com/blob/b1d2cbb62a3f71aed843a134ef68ec86540c3c8c/DESIGN.md)，缺少的中性色阶取自 [Steph Ango 的原版 Flexoki](https://stephango.com/flexoki)。与社区 Flexoki 插件可并存。
+一张纸面，一套墨阶。为 Paseo 提供 **Paper** 和 **Ink** 两个独立主题，优先使用 [suenyiyang.com 的 DESIGN.md](https://github.com/suenyiyang/suenyiyang.com/blob/b1d2cbb62a3f71aed843a134ef68ec86540c3c8c/DESIGN.md)，缺少的中性色阶取自 [Steph Ango 的原版 Flexoki](https://stephango.com/flexoki)。本插件的运行时 ID 是 `suenyiyang-flexoki-theme`，与[社区版](https://paseo.sh/plugins/alhassanaraouf/flexoki-theme)的 `paseo-flexoki-theme` 不同，可以同时安装。
 
 ## 安装与使用
 
@@ -10,7 +10,7 @@
 paseo plugin install github:suenyiyang/paseo-flexoki-theme
 ~~~
 
-私有仓库需要主机有相应 Git 凭证；也可以先克隆仓库，再运行 `paseo plugin install "$PWD"`。按客户端提示允许本插件，在 **Settings → Appearance** 选择 **Flexoki Paper** 或 **Flexoki Ink**。
+私有仓库需要主机有相应 Git 凭证；也可以先克隆仓库，再运行 `paseo plugin install "$PWD"`。按客户端提示允许本插件，在 **Settings → Appearance** 选择 **Paseo Flexoki · Paper** 或 **Paseo Flexoki · Ink**。
 
 在插件的 **Flexoki accents** 设置页，分别输入浅色和深色的 `#RRGGBB`，按 **Save**。强调色同时控制焦点环和侧栏选中底色；**Reset** 恢复网站蓝。设置按 Paseo 主机持久化，客户端通过订阅接收变化。低对比度的自定义色会提示，但不会被悄悄改成其他颜色。
 
