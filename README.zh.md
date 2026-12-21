@@ -20,3 +20,7 @@ paseo plugin install github:suenyiyang/paseo-flexoki-theme
 在插件设置中打开 **Flexoki accents**，分别输入浅色和深色主题的色值（`#RRGGBB`），点击 **Save**。焦点环和侧栏选中项的底色也会随之变化。
 
 点击 **Reset** 恢复默认值：浅色 `#205EA6`，深色 `#4385BE`。
+
+## 致谢
+
+感谢 Steph Ango 创作了 [Flexoki](https://stephango.com/flexoki)。这两款主题的配色均以它为基础。

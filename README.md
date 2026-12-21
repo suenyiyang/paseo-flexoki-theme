@@ -20,3 +20,7 @@ Choose **Flexoki Light** or **Flexoki Dark** in **Settings → Appearance**.
 Open **Flexoki accents** in the plugin settings. Enter a hex color (`#RRGGBB`) for each theme and select **Save**. The accent also sets the focus ring and tints the selected sidebar item.
 
 **Reset** restores the defaults: `#205EA6` for light and `#4385BE` for dark.
+
+## Credits
+
+Thanks to Steph Ango for creating [Flexoki](https://stephango.com/flexoki), the color palette these themes are based on.
