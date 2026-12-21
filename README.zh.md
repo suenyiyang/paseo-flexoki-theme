@@ -3,7 +3,7 @@
 
 | Flexoki Light | Flexoki Dark |
 | :---: | :---: |
-| ![浅色主题下的通用设置](./docs/previews/flexoki-light.png) | ![深色主题下的通用设置](./docs/previews/flexoki-dark.png) |
+| ![浅色主题下的示例对话](./docs/previews/flexoki-light.png) | ![深色主题下的同一段对话](./docs/previews/flexoki-dark.png) |
 
 ## 安装
 

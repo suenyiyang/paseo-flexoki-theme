@@ -3,7 +3,7 @@
 
 | Flexoki Light | Flexoki Dark |
 | :---: | :---: |
-| ![General settings in Flexoki Light](./docs/previews/flexoki-light.png) | ![General settings in Flexoki Dark](./docs/previews/flexoki-dark.png) |
+| ![A sample chat in Flexoki Light](./docs/previews/flexoki-light.png) | ![The same chat in Flexoki Dark](./docs/previews/flexoki-dark.png) |
 
 ## Install
 
