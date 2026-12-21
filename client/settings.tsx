@@ -13,7 +13,7 @@ function Editor({ state, color }: { state: Ready; color: string }) {
       const hex = draft[mode];
       const ok = /^#[0-9a-f]{6}$/i.test(hex);
       const ratio = ok ? contrast(hex, palette(mode).background) : 0;
-      return <SettingsInput key={mode} label={mode === "light" ? "Paper accent" : "Ink accent"} initialValue={state.values[mode]}
+      return <SettingsInput key={mode} label={mode === "light" ? "Light accent" : "Dark accent"} initialValue={state.values[mode]}
         onChangeText={v => setDraft(d => ({ ...d, [mode]: v.trim() }))}
         error={!ok ? "Use #RRGGBB" : ratio < 4.5 ? "Low contrast on the page background (" + ratio.toFixed(2) + ":1)" : undefined} />;
     })}
